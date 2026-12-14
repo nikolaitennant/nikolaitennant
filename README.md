@@ -1,12 +1,21 @@
 # Nikolai Tennant
 
-I’m an AI engineer in London. At AlphaX, I build and run the multi-agent system that maps where companies operate, down to individual mines and factories. Previously I built retail models at dunnhumby, including work on which handsets Tesco Mobile should stock.
+[Portfolio](https://nikolaitennant.com/) · [Google Scholar](https://scholar.google.com/citations?user=ZuRMLPEAAAAJ) · [ORCID](https://orcid.org/0009-0006-0563-2105)
+
+I’m an AI engineer at [AlphaX](https://nikolaitennant.com/experience/#naturealpha) in London. I built a multi-agent system that helps investors map where companies operate. It can trace a mine registered to a local subsidiary back to the parent company in a fund’s portfolio.
 
 ![A copper mine depicted in layers of copper and navy paper.](assets/copper-terraces.jpg)
 
-At Brown University, I developed the neural network and software behind **TimeFlies**. Ananya Pavuluri and I were co-first authors of the study showing that gene expression in a single nucleus can predict a fruit fly’s age group. [Paper in Scientific Reports](https://doi.org/10.1038/s41598-026-48613-0) · [Python package](https://github.com/rsinghlab/TimeFlies)
+At [dunnhumby](https://nikolaitennant.com/experience/#dunnhumby), I was promoted to Research Engineer after rotations in applied data science and data engineering. I maintained PySpark pipelines and co-developed a Python package to estimate how adding or removing products affects sales and profit.
 
-- [RAG Scholar](https://ragscholar.nikolaitennant.com/) is my web and iOS study app. Its OpenAI agent searches private class readings and cites the passages behind an answer. [Source code](https://github.com/nikolaitennant/rag_scholar)
-- [SenID](https://github.com/nikolaitennant/SenID) asks whether a model trained on images of mouse cells can recognise senescence in human cells.
+For [Tesco Mobile](https://nikolaitennant.com/experience/#dunnhumby-associate), I adapted grocery assortment models to help shops choose which phones to stock. Because people can go years between phones, I used customer embeddings from an autoencoder to supplement the limited repeat purchase data.
 
-[Portfolio](https://nikolaitennant.com/) · [Google Scholar](https://scholar.google.com/citations?user=ZuRMLPEAAAAJ) · [ORCID](https://orcid.org/0009-0006-0563-2105)
+## Research on ageing at Brown University
+
+- **[TimeFlies](https://github.com/rsinghlab/TimeFlies)** · I developed the neural network behind this Python package. It predicts a fruit fly’s age group from gene expression in a single nucleus. Ananya Pavuluri and I are co-first authors of the [paper in Scientific Reports](https://doi.org/10.1038/s41598-026-48613-0).
+- **[SenID](https://github.com/nikolaitennant/SenID)** · For my MSc, I trained a classifier on images of mouse cell nuclei and tested whether it could recognise senescence in human cells.
+
+## Projects you can try
+
+- **[RAG Scholar](https://ragscholar.nikolaitennant.com/)** · Ask a question about your course readings and open the exact passage behind the answer. [Web and iOS source code](https://github.com/nikolaitennant/rag_scholar)
+- **[Living Landscapes](https://nikolaitennant.com/projects/living-landscapes/)** · I used Swift and Metal to make the light in a Mac wallpaper follow the sun where you are. [Latest Mac release](https://github.com/nikolaitennant/living-landscapes-releases/releases/latest)
