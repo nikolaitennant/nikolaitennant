@@ -12,10 +12,10 @@ For [Tesco Mobile](https://nikolaitennant.com/experience/#dunnhumby-associate), 
 
 ## Research on ageing at Brown University
 
-- **[TimeFlies](https://github.com/rsinghlab/TimeFlies)** · I developed the neural network behind this Python package. It predicts a fruit fly’s age group from gene expression in a single nucleus. Ananya Pavuluri and I are co-first authors of the [paper in Scientific Reports](https://doi.org/10.1038/s41598-026-48613-0).
+- **[TimeFlies](https://github.com/rsinghlab/TimeFlies)** · I developed a convolutional neural network to predict a fruit fly’s age group from gene expression in a single nucleus. Ananya Pavuluri and I are co-first authors of the [paper in Scientific Reports](https://doi.org/10.1038/s41598-026-48613-0).
 - **[SenID](https://github.com/nikolaitennant/SenID)** · For my MSc, I trained a classifier on images of mouse cell nuclei and tested whether it could recognise senescence in human cells.
 
 ## Projects you can try
 
-- **[RAG Scholar](https://ragscholar.nikolaitennant.com/)** · Ask a question about your course readings and open the exact passage behind the answer. [Web and iOS source code](https://github.com/nikolaitennant/rag_scholar)
-- **[Living Landscapes](https://nikolaitennant.com/projects/living-landscapes/)** · I used Swift and Metal to make the light in a Mac wallpaper follow the sun where you are. [Latest Mac release](https://github.com/nikolaitennant/living-landscapes-releases/releases/latest)
+- **[RAG Scholar](https://ragscholar.nikolaitennant.com/)** · I combined keyword and vector search so students can ask about their readings and open each cited passage. [Web and iOS source code](https://github.com/nikolaitennant/rag_scholar)
+- **[Living Landscapes](https://nikolaitennant.com/projects/living-landscapes/)** · I built a Swift app for macOS that uses a Metal shader to relight landscape photos as the sun moves. [Latest Mac release](https://github.com/nikolaitennant/living-landscapes-releases/releases/latest)
