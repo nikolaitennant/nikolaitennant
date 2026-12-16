@@ -8,7 +8,7 @@ I’m an AI engineer at [AlphaX](https://nikolaitennant.com/experience/#natureal
 
 At [dunnhumby](https://nikolaitennant.com/experience/#dunnhumby), I was promoted to Research Engineer after rotations in applied data science and data engineering. I maintained PySpark pipelines and co-developed a Python package to estimate how adding or removing products affects sales and profit.
 
-For [Tesco Mobile](https://nikolaitennant.com/experience/#dunnhumby-associate), I adapted grocery assortment models to help shops choose which phones to stock. Because people can go years between phones, I used customer embeddings from an autoencoder to supplement the limited repeat purchase data.
+For [Tesco Mobile](https://nikolaitennant.com/experience/#dunnhumby-associate), I rebuilt the grocery assortment logic to help each shop choose which phones to stock. Customers can go years between phones, so repeat purchases told us little about which handsets they might buy in place of one another. I restructured data from five million customers and used an autoencoder to derive customer embeddings, a key new input to the composite handset substitution score.
 
 ## Research on ageing at Brown University
 
@@ -18,4 +18,4 @@ For [Tesco Mobile](https://nikolaitennant.com/experience/#dunnhumby-associate), 
 ## Projects you can try
 
 - **[RAG Scholar](https://ragscholar.nikolaitennant.com/)** · I combined keyword and vector search so students can ask about their readings and open each cited passage. [Web and iOS source code](https://github.com/nikolaitennant/rag_scholar)
-- **[Living Landscapes](https://nikolaitennant.com/projects/living-landscapes/)** · I built a Swift and Metal wallpaper app for my team at AlphaX, then wanted it on my own Mac. It follows the changing light outside with your photos, films or one of 117 landscapes. [Try it over Lake Tahoe](https://nikolaitennant.com/projects/living-landscapes/) · [Download for Mac](https://github.com/nikolaitennant/living-landscapes-releases/releases/latest/download/Living-Landscapes.zip)
+- **[Living Landscapes](https://nikolaitennant.com/projects/living-landscapes/)** · I built a Swift and Metal wallpaper app for my team at AlphaX, then wanted it on my own Mac. It follows the changing light outside with your photos, films or one of 109 landscapes. [Try it over Lake Tahoe](https://nikolaitennant.com/projects/living-landscapes/) · [Download for Mac](https://github.com/nikolaitennant/living-landscapes-releases/releases/latest/download/Living-Landscapes.zip)
