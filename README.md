@@ -15,7 +15,7 @@ For [Tesco Mobile](https://nikolaitennant.com/experience/#dunnhumby-associate), 
 I study the biology of ageing. I’m interested in whether the molecular changes that let us predict an organism’s age can also help explain why it ages. My work combines interpretable machine learning, single-cell transcriptomics and biological imaging.
 
 - **[TimeFlies](https://github.com/rsinghlab/TimeFlies)** · In the Singh Lab at Brown, I developed a convolutional neural network to predict a fruit fly’s age group from gene expression in a single nucleus. Ananya Pavuluri and I are co-first authors of the [paper in Scientific Reports](https://doi.org/10.1038/s41598-026-48613-0).
-- **[Clocksmith](https://github.com/nikolaitennant/clocksmith)** · Packaging the code behind TimeFlies gave me the idea for Clocksmith. I’m developing this open-source Python toolkit so researchers can build ageing clocks from single-cell and single-nucleus RNA sequencing data, examine which genes influence predictions and test their clocks on new samples. [Read the manual](https://nikolaitennant.com/clocksmith/)
+- **[Clocksmith](https://github.com/nikolaitennant/clocksmith)** · Packaging the code behind TimeFlies gave me the idea for Clocksmith. I built and released this open-source Python toolkit on [PyPI](https://pypi.org/project/clocksmith/). Researchers can use it to train ageing clocks on single-cell and single-nucleus RNA sequencing data, examine which genes influence predictions and test their clocks on new samples. [Read the manual](https://nikolaitennant.com/clocksmith/)
 - **[SenID](https://github.com/nikolaitennant/SenID)** · For my MSc, I trained a classifier on images of mouse cell nuclei and tested whether it could recognise senescence in human cells.
 
 ## Projects you can try
